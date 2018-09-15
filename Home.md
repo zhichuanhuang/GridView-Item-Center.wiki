@@ -6,11 +6,10 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-
     <RelativeLayout
         android:layout_width="64dp"
-        android:layout_height="68dp"
-        android:layout_gravity="center"
+        android:layout_height="64dp"
+        android:layout_gravity="center_horizontal"
         android:layout_marginTop="4dp">
     </RelativeLayout>
 </FrameLayout>
